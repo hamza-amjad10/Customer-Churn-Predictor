@@ -28,7 +28,7 @@ Pandas, NumPy (data handling)
 
 Scikit-learn (preprocessing + Logistic Regression)
 
-Joblib (model persistence)
+Joblib (model persistence,load,save)
 
 Streamlit (frontend web app)
 
