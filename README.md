@@ -33,7 +33,7 @@ Joblib (model persistence,load,save)
 Streamlit (frontend web app)
 
 📂 Project Structure
-.
+```
 ├── 7 churn.csv                 # Dataset
 ├── logistic_regression_model.py              # Training script (preprocessing + model training + save pkl files)
 ├── web_app.py                      # Streamlit web app
@@ -43,12 +43,12 @@ Streamlit (frontend web app)
 ├── ohe_churn.pkl               # OneHotEncoder
 ├── target_le_churn.pkl         # Target LabelEncoder
 └── README.md                   # Project documentation
-
+```
 Installation
 
 Clone the repo:
 
-git clone https://github.com/your-username/churn-prediction-app.git
+git clone https://github.com/hamza-amjad10/Customer-Churn-Predictor.git
 cd churn-prediction-app
 
 
